@@ -2,7 +2,7 @@
 
 Loïc Olivier
 
-Pipeline PysSpark en architecture Medallion(Bronze/ Silver / Gold) qui intègre la billetterie, le référentiel des évènement et le référentiel des lieux, afin de produire des indicateurs pour la direction.
+Pipeline PySpark en architecture Medallion(Bronze / Silver / Gold) qui intègre la billetterie, le référentiel des évènements et le référentiel des lieux, afin de produire des indicateurs pour la direction.
 
 ## Architecture
 
