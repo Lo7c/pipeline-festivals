@@ -1,0 +1,8 @@
+﻿id_lieu,nom_lieu,ville,region,capacite_site
+L001,Parc des Rives,Lille,Hauts-de-France,4000
+L002,La Grande Halle,Lyon,Auvergne-Rhône-Alpes,3200
+L003,Docks du Port,Marseille,Provence-Alpes-Côte d'Azur,3500
+L004,Esplanade du Canal,Bordeaux,Nouvelle-Aquitaine,2600
+L005,Parc des Expositions,Nantes,Pays de la Loire,4200
+L006,Théâtre de Verdure,Montpellier,Occitanie,1800
+L007,Ancienne Filature,Roubaix,Hauts-de-France,1400

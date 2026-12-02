@@ -1,0 +1,119 @@
+[
+  {
+    "id_evenement": "E001",
+    "nom_evenement": "Nuits Sonores du Nord",
+    "categorie": "Musique",
+    "date_debut": "2026-06-12",
+    "date_fin": "2026-06-14",
+    "id_lieu": "L001",
+    "capacite_max": 3000
+  },
+  {
+    "id_evenement": "E002",
+    "nom_evenement": "Lyon Jazz en Ville",
+    "categorie": "Musique",
+    "date_debut": "2026-06-19",
+    "date_fin": "2026-06-21",
+    "id_lieu": "L002",
+    "capacite_max": 2600
+  },
+  {
+    "id_evenement": "E003",
+    "nom_evenement": "Les Docks Électro",
+    "categorie": "Musique",
+    "date_debut": "2026-07-03",
+    "date_fin": "2026-07-04",
+    "id_lieu": "L003",
+    "capacite_max": 2800
+  },
+  {
+    "id_evenement": "E004",
+    "nom_evenement": "Bordeaux en Scène",
+    "categorie": "Spectacle vivant",
+    "date_debut": "2026-07-10",
+    "date_fin": "2026-07-12",
+    "id_lieu": "L004",
+    "capacite_max": 2200
+  },
+  {
+    "id_evenement": "E005",
+    "nom_evenement": "Nantes Manga Fest",
+    "categorie": "Culture",
+    "date_debut": "2026-07-17",
+    "date_fin": "2026-07-19",
+    "id_lieu": "L005",
+    "capacite_max": 3500
+  },
+  {
+    "id_evenement": "E006",
+    "nom_evenement": "Montpellier Danse",
+    "categorie": "Danse",
+    "date_debut": "2026-08-01",
+    "date_fin": "2026-08-02",
+    "id_lieu": "L006",
+    "capacite_max": 1500
+  },
+  {
+    "id_evenement": "E007",
+    "nom_evenement": "Roubaix Street Art",
+    "categorie": "Culture",
+    "date_debut": "2026-08-08",
+    "date_fin": "2026-08-09",
+    "id_lieu": "L007",
+    "capacite_max": 1200
+  },
+  {
+    "id_evenement": "E008",
+    "nom_evenement": "Lille Comedy Week",
+    "categorie": "Humour",
+    "date_debut": "2026-08-14",
+    "date_fin": "2026-08-16",
+    "id_lieu": "L001",
+    "capacite_max": 1800
+  },
+  {
+    "id_evenement": "E009",
+    "nom_evenement": "Les Voix du Rhône",
+    "categorie": "Musique",
+    "date_debut": "2026-08-21",
+    "date_fin": "2026-08-23",
+    "id_lieu": "L002",
+    "capacite_max": 2400
+  },
+  {
+    "id_evenement": "E010",
+    "nom_evenement": "Festival Méditerranée",
+    "categorie": "Culture",
+    "date_debut": "2026-09-04",
+    "date_fin": "2026-09-06",
+    "id_lieu": "L003",
+    "capacite_max": 3200
+  },
+  {
+    "id_evenement": "E011",
+    "nom_evenement": "Nantes Photo Days",
+    "categorie": "Exposition",
+    "date_debut": "2026-09-11",
+    "date_fin": "2026-09-20",
+    "id_lieu": "L005",
+    "capacite_max": 2800
+  },
+  {
+    "id_evenement": "E012",
+    "nom_evenement": "Scènes d'Automne",
+    "categorie": "Spectacle vivant",
+    "date_debut": "2026-09-25",
+    "date_fin": "2026-09-27",
+    "id_lieu": "L004",
+    "capacite_max": 2000
+  },
+  {
+    "id_evenement": "E013",
+    "nom_evenement": "Festival Hors Cadre",
+    "categorie": "Culture",
+    "date_debut": "2026-09-18",
+    "date_fin": "2026-09-19",
+    "id_lieu": "L999",
+    "capacite_max": 900
+  }
+]

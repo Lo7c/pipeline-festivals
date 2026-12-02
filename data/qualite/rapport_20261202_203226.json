@@ -1,0 +1,104 @@
+[
+  {
+    "etape": "bronze",
+    "controle": "billetterie : lignes Bronze = lignes du fichier",
+    "valeur": "6010 / 6010",
+    "statut": "OK"
+  },
+  {
+    "etape": "bronze",
+    "controle": "evenements : lignes Bronze = lignes du fichier",
+    "valeur": "13 / 13",
+    "statut": "OK"
+  },
+  {
+    "etape": "bronze",
+    "controle": "lieux : lignes Bronze = lignes du fichier",
+    "valeur": "7 / 7",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "billetterie : Bronze = Silver + rejets",
+    "valeur": "6010 = 5954 + 56",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "id_vente unique",
+    "valeur": "0",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "quantité > 0, prix >= 0, montant renseigné",
+    "valeur": "0",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "toutes les ventes ont un événement connu",
+    "valeur": "0",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "ventes_enrichies : aucune vente perdue ni dupliquée",
+    "valeur": "5954 / 5954",
+    "statut": "OK"
+  },
+  {
+    "etape": "silver",
+    "controle": "ventes datées après la fin de l'événement",
+    "valeur": "1497",
+    "statut": "ALERTE"
+  },
+  {
+    "etape": "silver",
+    "controle": "ventes sans date",
+    "valeur": "8",
+    "statut": "ALERTE"
+  },
+  {
+    "etape": "silver",
+    "controle": "prix déduits de la grille tarifaire",
+    "valeur": "5",
+    "statut": "ALERTE"
+  },
+  {
+    "etape": "silver",
+    "controle": "événements dont le lieu est inconnu",
+    "valeur": "1",
+    "statut": "ALERTE"
+  },
+  {
+    "etape": "gold",
+    "controle": "ca_par_evenement : somme du CA = CA Silver",
+    "valeur": "420762.00 / 420762.00",
+    "statut": "OK"
+  },
+  {
+    "etape": "gold",
+    "controle": "performances_ville_categorie : somme du CA = CA Silver",
+    "valeur": "420762.00 / 420762.00",
+    "statut": "OK"
+  },
+  {
+    "etape": "gold",
+    "controle": "ventes_par_semaine : CA daté + CA sans date = CA Silver",
+    "valeur": "420297.00 + 465.00 / 420762.00",
+    "statut": "OK"
+  },
+  {
+    "etape": "gold",
+    "controle": "une ligne par événement",
+    "valeur": "13 / 13",
+    "statut": "OK"
+  },
+  {
+    "etape": "gold",
+    "controle": "taux de remplissage entre 0 et 1",
+    "valeur": "0",
+    "statut": "OK"
+  }
+]

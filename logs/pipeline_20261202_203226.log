@@ -1,0 +1,41 @@
+2026-12-02 20:32:29,860 | INFO    | -- Étape bronze --
+2026-12-02 20:32:32,227 | INFO    | Bronze: billetterie -> /Users/loic/Library/Mobile Documents/com~apple~CloudDocs/Université/M2/Applications en entreprise/TP8/pipeline_festivals/data/bronze/billetterie
+2026-12-02 20:32:32,470 | INFO    | Bronze: evenements -> /Users/loic/Library/Mobile Documents/com~apple~CloudDocs/Université/M2/Applications en entreprise/TP8/pipeline_festivals/data/bronze/evenements
+2026-12-02 20:32:32,674 | INFO    | Bronze: lieux -> /Users/loic/Library/Mobile Documents/com~apple~CloudDocs/Université/M2/Applications en entreprise/TP8/pipeline_festivals/data/bronze/lieux
+2026-12-02 20:32:32,953 | INFO    | [bronze] OK - billetterie : lignes Bronze = lignes du fichier: 6010 / 6010
+2026-12-02 20:32:33,040 | INFO    | [bronze] OK - evenements : lignes Bronze = lignes du fichier: 13 / 13
+2026-12-02 20:32:33,121 | INFO    | [bronze] OK - lieux : lignes Bronze = lignes du fichier: 7 / 7
+2026-12-02 20:32:33,121 | INFO    | Étape bronze terminée en 3.3 s
+2026-12-02 20:32:33,121 | INFO    | -- Étape silver --
+2026-12-02 20:32:35,945 | INFO    | Silver : lieux, evenements, billetterie, rejets, ventes_enrichies écrits
+2026-12-02 20:32:36,171 | INFO    | [silver] OK - billetterie : Bronze = Silver + rejets: 6010 = 5954 + 56
+2026-12-02 20:32:36,279 | INFO    | [silver] OK - id_vente unique: 0
+2026-12-02 20:32:36,348 | INFO    | [silver] OK - quantité > 0, prix >= 0, montant renseigné: 0
+2026-12-02 20:32:36,449 | INFO    | [silver] OK - toutes les ventes ont un événement connu: 0
+2026-12-02 20:32:36,513 | INFO    | [silver] OK - ventes_enrichies : aucune vente perdue ni dupliquée: 5954 / 5954
+2026-12-02 20:32:36,592 | WARNING | [silver] ALERTE - ventes datées après la fin de l'événement: 1497
+2026-12-02 20:32:36,633 | WARNING | [silver] ALERTE - ventes sans date: 8
+2026-12-02 20:32:36,673 | WARNING | [silver] ALERTE - prix déduits de la grille tarifaire: 5
+2026-12-02 20:32:36,738 | WARNING | [silver] ALERTE - événements dont le lieu est inconnu: 1
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - quantité nulle ou négative : 10
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - identifiant de vente manquant : 3
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - prix manquant non déductible : 7
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - prix négatif : 6
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - doublon exact : 10
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - événement inconnu du référentiel : 12
+2026-12-02 20:32:36,815 | INFO    | [silver] rejets - quantité manquante ou invalide : 8
+2026-12-02 20:32:36,815 | INFO    | Étape silver terminée en 3.7 s
+2026-12-02 20:32:36,815 | INFO    | -- Étape gold --
+2026-12-02 20:32:37,493 | INFO    | Gold : ca_par_evenement écrit
+2026-12-02 20:32:37,615 | INFO    | Gold : taux_remplissage écrit
+2026-12-02 20:32:37,776 | INFO    | Gold : performances_ville_categorie écrit
+2026-12-02 20:32:38,071 | INFO    | Gold : ventes_par_semaine écrit
+2026-12-02 20:32:38,233 | INFO    | [gold] OK - ca_par_evenement : somme du CA = CA Silver: 420762.00 / 420762.00
+2026-12-02 20:32:38,301 | INFO    | [gold] OK - performances_ville_categorie : somme du CA = CA Silver: 420762.00 / 420762.00
+2026-12-02 20:32:38,414 | INFO    | [gold] OK - ventes_par_semaine : CA daté + CA sans date = CA Silver: 420297.00 + 465.00 / 420762.00
+2026-12-02 20:32:38,531 | INFO    | [gold] OK - une ligne par événement: 13 / 13
+2026-12-02 20:32:38,612 | INFO    | [gold] OK - taux de remplissage entre 0 et 1: 0
+2026-12-02 20:32:38,612 | INFO    | Étape gold terminée en 1.8 s
+2026-12-02 20:32:38,612 | INFO    | Pipeline terminé avec succès
+2026-12-02 20:32:38,612 | INFO    | Rapport qualité : data/qualite/rapport_20261202_203226.json
+2026-12-02 20:32:38,920 | INFO    | Closing down clientserver connection
